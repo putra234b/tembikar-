@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-coffee: #2B1B12;
+  --color-coffee-soft: #432B1E;
+  --color-coffee-muted: #6B5344;
+  --color-cream: #F5EDE0;
+  --color-cream-soft: #FAF5EC;
+  --color-beige: #D9C7AA;
+  --color-ivory: #FFFDF9;
+  --color-gold: #B8934A;
+  --color-gold-hover: #9F7C38;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --surface-ivory: #FFFDF9;
+  --surface-cream: #F5EDE0;
+  --surface-coffee: #2B1B12;
+  --border-hairline: rgba(43, 27, 18, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--surface-ivory);
+  color: var(--surface-coffee);
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbar for horizontal category strip while keeping scroll usable */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid #B8934A;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

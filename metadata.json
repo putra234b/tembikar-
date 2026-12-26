@@ -1,0 +1,6 @@
+{
+  "name": "Tembikar Resto & Coffee",
+  "description": "Website resmi dan e-menu digital Tembikar Resto & Coffee di Curug, Tangerang. Jelajahi hidangan Nusantara, Western, dan racikan kopi pilihan, lalu pesan langsung via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
